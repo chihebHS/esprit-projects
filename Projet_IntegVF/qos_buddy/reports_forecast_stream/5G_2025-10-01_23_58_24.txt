@@ -1,0 +1,9 @@
+Situation: An anomaly was detected for 5G network at 2025-10-01 23:58:24.
+
+Key Evidence: latency=12.248ms, jitter=16.711ms, throughput=785.147mbps, packet_loss=3.719%, error_rate=1.122%, signal=-83.833dBm, active_users=337; severity=critical, score=57695.678, reconstruction_error=10840.888819, threshold=0.187898.
+
+Recommended Action: Investigate packet loss and adjust network configuration.
+
+Escalation: critical.
+
+Next Check: Review the KPI trend after the next monitoring interval.

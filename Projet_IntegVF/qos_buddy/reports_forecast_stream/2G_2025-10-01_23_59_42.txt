@@ -1,0 +1,9 @@
+Situation: An anomaly was detected for 2G network at 2025-10-01 23:59:42.
+
+Key Evidence: latency=396.611ms, jitter=12.45ms, throughput=0.508mbps, packet_loss=2.89%, error_rate=0.957%, signal=-79.303dBm, active_users=413; severity=critical, score=47059.2223, reconstruction_error=8884.889602, threshold=0.188802.
+
+Recommended Action: Optimize traffic handling and throughput allocation.
+
+Escalation: critical.
+
+Next Check: Review the KPI trend after the next monitoring interval.

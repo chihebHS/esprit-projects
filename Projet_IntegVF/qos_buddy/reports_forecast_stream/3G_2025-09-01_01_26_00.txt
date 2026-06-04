@@ -1,0 +1,9 @@
+Situation: An anomaly was detected for 3G network at 2025-09-01 01:26:00.
+
+Key Evidence: latency=98.925ms, jitter=15.173ms, throughput=5.104mbps, packet_loss=2.985%, error_rate=0.978%, signal=-73.376dBm, active_users=277; severity=critical, score=1003.8231, reconstruction_error=438.928012, threshold=0.437256.
+
+Recommended Action: Monitor network health and review the latest anomalies.
+
+Escalation: critical.
+
+Next Check: Review the KPI trend after the next monitoring interval.

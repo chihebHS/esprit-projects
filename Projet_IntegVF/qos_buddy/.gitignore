@@ -1,0 +1,45 @@
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ----------------------
+# Virtual environment
+# ----------------------
+venv/
+.env/
+.env
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env.*
+*.env
+
+# ----------------------
+# Jupyter / Colab
+# ----------------------
+.ipynb_checkpoints/
+
+# ----------------------
+# Models / weights (optional but recommended)
+# ----------------------
+#saved_models/
+#models/*.keras
+#models/*.h5
+#*.npy
+
+# ----------------------
+# Logs
+# ----------------------
+logs/
+*.log
+
+# ----------------------
+# OS files
+# ----------------------
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+Situation: An anomaly was detected for 4G network at 2025-10-01 23:59:06.
+
+Key Evidence: latency=34.123ms, jitter=15.521ms, throughput=62.761mbps, packet_loss=2.525%, error_rate=1.085%, signal=-81.07dBm, active_users=256; severity=critical, score=6135.0829, reconstruction_error=3718.160267, threshold=0.606049.
+
+Recommended Action: Check equipment health and error rate trends.
+
+Escalation: critical.
+
+Next Check: Review the KPI trend after the next monitoring interval.

@@ -1,0 +1,32 @@
+**DAILY REPORT**
+Date: 2025-10-02
+Network: 2G
+Severity: critical
+
+**Stats:**
+- windows: 18
+- anomalies: 18 (100.0%)
+- mean error: 1012.1232
+- max error: 1031.2992
+- threshold: 0.1888
+
+**Anomalous metrics:**
+- latency_ms: 267.972
+- jitter_ms: 17.947
+- throughput_mbps: 0.762
+- packet_loss_rate: 1.991
+- error_rate: 0.992
+- signal_strength_dbm: -89.576
+- active_users: 365.102
+
+1. DAILY ASSESSMENT
+The 2G network shows critical daily severity with 18 anomalies over 18 windows.
+
+2. DETECTED ISSUES
+Key KPI means on anomaly windows indicate latency=267.972ms, jitter=17.947ms, throughput=0.762mbps, packet_loss=1.991%, error_rate=0.992%, signal=-89.576dBm, active_users=365.
+
+3. ROOT CAUSE
+Likely causes include congestion, interference, or configuration drift inferred from anomaly concentration and KPI shifts.
+
+4. RECOMMENDATIONS
+Investigate top affected KPIs, validate capacity and radio parameters, and monitor next-day anomaly rate for improvement.

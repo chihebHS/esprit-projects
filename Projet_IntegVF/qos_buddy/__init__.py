@@ -1,0 +1,1 @@
+"""QoS Buddy package."""

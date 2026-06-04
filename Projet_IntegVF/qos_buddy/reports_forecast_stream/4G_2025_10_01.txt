@@ -1,0 +1,32 @@
+**DAILY REPORT**
+Date: 2025-10-01
+Network: 4G
+Severity: critical
+
+**Stats:**
+- windows: 19
+- anomalies: 19 (100.0%)
+- mean error: 3385.6928
+- max error: 7254.955
+- threshold: 0.606
+
+**Anomalous metrics:**
+- latency_ms: 34.729
+- jitter_ms: 15.182
+- throughput_mbps: 59.585
+- packet_loss_rate: 2.685
+- error_rate: 0.999
+- signal_strength_dbm: -80.017
+- active_users: 262.642
+
+1. DAILY ASSESSMENT
+The 4G network shows critical daily severity with 19 anomalies over 19 windows.
+
+2. DETECTED ISSUES
+Key KPI means on anomaly windows indicate latency=34.729ms, jitter=15.182ms, throughput=59.585mbps, packet_loss=2.685%, error_rate=0.999%, signal=-80.017dBm, active_users=263.
+
+3. ROOT CAUSE
+Likely causes include congestion, interference, or configuration drift inferred from anomaly concentration and KPI shifts.
+
+4. RECOMMENDATIONS
+Investigate top affected KPIs, validate capacity and radio parameters, and monitor next-day anomaly rate for improvement.

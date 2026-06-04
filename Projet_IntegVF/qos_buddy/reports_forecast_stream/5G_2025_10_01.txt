@@ -1,0 +1,32 @@
+**DAILY REPORT**
+Date: 2025-10-01
+Network: 5G
+Severity: critical
+
+**Stats:**
+- windows: 1
+- anomalies: 1 (100.0%)
+- mean error: 2529.3724
+- max error: 2529.3724
+- threshold: 0.1879
+
+**Anomalous metrics:**
+- latency_ms: 14.502
+- jitter_ms: 15.809
+- throughput_mbps: 640.33
+- packet_loss_rate: 3.309
+- error_rate: 1.123
+- signal_strength_dbm: -69.804
+- active_users: 343.492
+
+1. DAILY ASSESSMENT
+The 5G network shows critical daily severity with 1 anomalies over 1 windows.
+
+2. DETECTED ISSUES
+Key KPI means on anomaly windows indicate latency=14.502ms, jitter=15.809ms, throughput=640.33mbps, packet_loss=3.309%, error_rate=1.123%, signal=-69.804dBm, active_users=343.
+
+3. ROOT CAUSE
+Likely causes include congestion, interference, or configuration drift inferred from anomaly concentration and KPI shifts.
+
+4. RECOMMENDATIONS
+Investigate top affected KPIs, validate capacity and radio parameters, and monitor next-day anomaly rate for improvement.

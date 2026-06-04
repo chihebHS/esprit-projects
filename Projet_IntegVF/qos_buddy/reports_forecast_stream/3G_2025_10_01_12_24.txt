@@ -1,0 +1,32 @@
+**DAILY REPORT**
+Date: 2025-10-01_12-24
+Network: 3G
+Severity: critical
+
+**Stats:**
+- windows: 1
+- anomalies: 1 (100.0%)
+- mean error: 372.419
+- max error: 372.419
+- threshold: 0.4373
+
+**Anomalous metrics:**
+- latency_ms: 110.653
+- jitter_ms: 12.912
+- throughput_mbps: 5.249
+- packet_loss_rate: 2.565
+- error_rate: 1.048
+- signal_strength_dbm: -80.557
+- active_users: 243.842
+
+1. DAILY ASSESSMENT
+The 3G network shows critical daily severity with 1 anomalies over 1 windows.
+
+2. DETECTED ISSUES
+Key KPI means on anomaly windows indicate latency=110.653ms, jitter=12.912ms, throughput=5.249mbps, packet_loss=2.565%, error_rate=1.048%, signal=-80.557dBm, active_users=244.
+
+3. ROOT CAUSE
+Likely causes include congestion, interference, or configuration drift inferred from anomaly concentration and KPI shifts.
+
+4. RECOMMENDATIONS
+Investigate top affected KPIs, validate capacity and radio parameters, and monitor next-day anomaly rate for improvement.

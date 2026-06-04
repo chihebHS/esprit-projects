@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html.dark {
+  color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
+}
+html {
+
+  
+  --bg: #0A0B0D;
+  --bg-secondary: #1C1D21;
+  --bg-tertiary: #2C2D31;
+  --text: #E5E7EB;
+  --text-secondary: #A1A5B4;
+  --border: #3C3D42;
+  --scroll-track: #0A0B0D;
+  --scroll-thumb: #1C1D21;
+  --scroll-thumb-hover: #2C2D31;
+}
+
+html.dark {
+  --bg: #0A0B0D;
+  --bg-secondary: #1C1D21;
+  --bg-tertiary: #2C2D31;
+  --text: #E5E7EB;
+  --text-secondary: #A1A5B4;
+  --border: #3C3D42;
+  --scroll-track: #0A0B0D;
+  --scroll-thumb: #1C1D21;
+  --scroll-thumb-hover: #2C2D31;
+}
+
+html.light {
+  color-scheme: light;
+  /* QoSBuddy-style light shell: off-white canvas, crisp blue accents */
+  --bg: #F4F6FA;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #EEF2F9;
+  --text: #0F172A;
+  --text-secondary: #64748B;
+  --border: #E2E8F0;
+  --accent: #2563EB;
+  --accent-soft: #DBEAFE;
+  --scroll-track: #F4F6FA;
+  --scroll-thumb: #CBD5E1;
+  --scroll-thumb-hover: #94A3B8;
+}
+
+body {
+  @apply bg-[var(--bg)] text-[var(--text)] antialiased transition-colors duration-300;
+}
+
+.bg-panel {
+  background-color: var(--bg-secondary);
+}
+
+.border-border {
+  border-color: var(--border);
+}
+
+.text-muted {
+  color: var(--text-secondary);
+}
+
+.bg-bg {
+  background-color: var(--bg);
+}
+
+.text-text {
+  color: var(--text);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+}
+
+/* Light mode color overrides */
+html.light aside {
+  @apply bg-[#FAFAFA] border-[#E5E7EB];
+}
+
+html.light [class*="bg-[#111214]"] {
+  @apply bg-[#FAFAFA];
+}
+
+html.light [class*="bg-[#1A1B1E]"] {
+  @apply bg-[#F3F4F6];
+}
+
+html.light [class*="bg-[#17181B]"] {
+  @apply bg-[#EEF2FF];
+}
+
+html.light [class*="text-[#8E9299]"] {
+  @apply text-[#6B7280];
+}
+
+html.light [class*="text-[#5C5F66]"] {
+  @apply text-[#9CA3AF];
+}
+
+html.light [class*="border-[#1C1D21]"] {
+  @apply border-[#E5E7EB];
+}
+
+html.light [class*="border-[#2C2D31]"] {
+  @apply border-[#D1D5DB];
+}
+
+html.light .bg-panel {
+  @apply bg-[#FAFAFA] border-[#E5E7EB];
+}
+
+html.light .text-text {
+  @apply text-[#1F2937];
+}
+
+html.light .bg-bg {
+  @apply bg-[#FFFFFF];
+}
+
+
